@@ -1,5 +1,5 @@
 [project]
-name = "deephaven-mcp"
+name = "iflow-mcp_deephaven-deephaven-mcp"
 dynamic = ["version"]
 description = "Unified Python package providing Model Context Protocol (MCP) servers for Deephaven: orchestrate Community Core data workers and power Documentation Q&A with LLMs. Supports AI-driven data workflows and agentic documentation assistance in a single deployable package."
 readme = "README.md"

@@ -1,0 +1,1 @@
+DH_MCP_CONFIG_FILE=/path/to/deephaven_mcp.json
